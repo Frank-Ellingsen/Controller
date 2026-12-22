@@ -1,5 +1,7 @@
 # UiA Controller App (v19 Production Release)
 
+> **Independent portfolio build.** Not commissioned by, affiliated with or endorsed by Universitetet i Agder (UiA). Figures are for demonstration only. Part of the [data_frank portfolio](https://frank-ellingsen.github.io/datafrank.github.io/).
+
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11+-blue.svg)](https://www.python.org/)
 [![DuckDB Engine](https://img.shields.io/badge/OLAP-DuckDB-yellow.svg)](https://duckdb.org/)
 [![Power BI Star Schema](https://img.shields.io/badge/BI-Power%20BI-gold.svg)](https://powerbi.microsoft.com/)
