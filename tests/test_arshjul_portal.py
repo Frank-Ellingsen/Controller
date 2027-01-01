@@ -17,7 +17,7 @@ else:
 
 def test_arshjul_matrix_file_exists():
     paths = [
-        ROOT_DIR / "Data" / "staging" / "arshjul_matrix_2026.xlsx",
+        ROOT_DIR / "data" / "staging" / "arshjul_matrix_2026.xlsx",
         ROOT_DIR / "excel" / "arshjul_matrix_2026.xlsx",
         ROOT_DIR / "uia-controller-app-v22" / "uia-controller-app" / "data" / "staging" / "arshjul_matrix_2026.xlsx"
     ]
@@ -41,7 +41,7 @@ def test_arshjul_skill_and_agent_docs():
     assert "Statlige Økonomiske Årshjulet" in skill_txt
     assert "F-05-20" in skill_txt
 
-    agents_p = ROOT_DIR / ".agents" / "AGENTS.md"
+    agents_p = ROOT_DIR / ".agents" / "agents.md"
     assert agents_p.exists()
     agents_txt = agents_p.read_text(encoding="utf-8")
     assert "Annual Wheel Specialist" in agents_txt
